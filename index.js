@@ -51,7 +51,7 @@ const MOUSE_POSITION = {
     x: Infinity, y: Infinity
 }
 
-for(let i = 0; i < 100; i++) {
+for(let i = 0; i < 500; i++) {
 
     let radius = 5 + Math.random() * 5;
     let x = Math.random() * canvas.width;
